@@ -1,0 +1,10 @@
+.env
+.venv
+__pycache__/
+*.pyc
+.loopin_state.json.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+backend/media_store/

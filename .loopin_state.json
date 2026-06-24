@@ -1,0 +1,931 @@
+{
+  "rooms": {
+    "OAWHJ0": {
+      "room_id": "174a4709-4ef6-4f8a-bece-0c773449ce8d",
+      "room_code": "OAWHJ0",
+      "name": "Test Room",
+      "created_at": "2026-06-22T08:20:56.429900Z"
+    },
+    "3GP1LZ": {
+      "room_id": "ff6e1d06-b052-4253-85aa-41632cca932a",
+      "room_code": "3GP1LZ",
+      "name": "AI Room",
+      "created_at": "2026-06-22T08:20:56.439501Z"
+    },
+    "IT26CJ": {
+      "room_id": "230c7b3d-82ab-4e29-a810-1d3d1f8dd119",
+      "room_code": "IT26CJ",
+      "name": "Native Group Bridge",
+      "created_at": "2026-06-22T08:20:56.451874Z"
+    },
+    "P8QZ40": {
+      "room_id": "bbf32221-0eb5-4596-a665-9b647ea20fc4",
+      "room_code": "P8QZ40",
+      "name": "Test Room",
+      "created_at": "2026-06-22T10:21:18.158272Z"
+    },
+    "TK6RE0": {
+      "room_id": "b7e6cf91-f9d0-444d-9766-2fae11efb8fe",
+      "room_code": "TK6RE0",
+      "name": "AI Room",
+      "created_at": "2026-06-22T10:21:18.169736Z"
+    },
+    "YVN4RI": {
+      "room_id": "214b2af1-7474-4650-bff3-7cbd90e800f3",
+      "room_code": "YVN4RI",
+      "name": "Native Group Bridge",
+      "created_at": "2026-06-22T10:21:18.182405Z"
+    },
+    "8R4TPF": {
+      "room_id": "e00feae5-567a-4ec2-831b-122a2897a153",
+      "room_code": "8R4TPF",
+      "name": "Test Room",
+      "created_at": "2026-06-22T10:21:54.895659Z"
+    },
+    "D8GEWC": {
+      "room_id": "bab2504f-91b7-43e7-afe4-4970fd51f229",
+      "room_code": "D8GEWC",
+      "name": "AI Room",
+      "created_at": "2026-06-22T10:21:54.908222Z"
+    },
+    "1VKDF7": {
+      "room_id": "aa889363-f791-4e27-be88-b93e70026362",
+      "room_code": "1VKDF7",
+      "name": "Native Group Bridge",
+      "created_at": "2026-06-22T10:21:54.925437Z"
+    },
+    "AHG35F": {
+      "room_id": "cd581060-7838-4ed1-b9e5-931829f73139",
+      "room_code": "AHG35F",
+      "name": "PyCon Hackathon Bridge",
+      "created_at": "2026-06-22T14:07:30.028043Z"
+    },
+    "RN1R4G": {
+      "room_id": "9b0a2556-bbf6-4a43-aeed-8bd902bf16f0",
+      "room_code": "RN1R4G",
+      "name": "PyCon Hackathon Bridge",
+      "created_at": "2026-06-24T01:34:05.539588Z"
+    },
+    "XEEBYH": {
+      "room_id": "dc0f6daa-c317-45a7-b1a8-de88dd94ad81",
+      "room_code": "XEEBYH",
+      "name": "PyCon Hackathon Bridge",
+      "created_at": "2026-06-24T01:38:36.412169Z"
+    }
+  },
+  "messages": {
+    "OAWHJ0": [
+      {
+        "message_id": "deb791a8-8fa1-4250-af62-9963debc5ad3",
+        "room_code": "OAWHJ0",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "hello",
+        "message_type": "text",
+        "created_at": "2026-06-22T08:20:56.433437Z",
+        "metadata": {}
+      }
+    ],
+    "3GP1LZ": [
+      {
+        "message_id": "e5666d21-fb1b-482e-9e80-19778383eea7",
+        "room_code": "3GP1LZ",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T08:20:56.441921Z",
+        "metadata": {}
+      },
+      {
+        "message_id": "b28a7532-4bef-44cb-b6f2-7d8b97f640d4",
+        "room_code": "3GP1LZ",
+        "sender_name": "LoopIn AI",
+        "source_platform": "openai",
+        "content": "[Summary via local-mock]\nLocal summary from recent bridge messages:\n- [08:20] web | Tester: We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T08:20:56.446244Z",
+        "metadata": {
+          "ai_mode": "summarize",
+          "ai_source": "local-mock",
+          "ok": true,
+          "requested_from": "web"
+        }
+      }
+    ],
+    "IT26CJ": [
+      {
+        "message_id": "51c40999-348b-471d-b839-40b94773fc4e",
+        "room_code": "IT26CJ",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Whatsapp group registered as 'Hackathon WhatsApp Group'. Status: registered-demo-official-api-required.",
+        "message_type": "text",
+        "created_at": "2026-06-22T08:20:56.456515Z",
+        "metadata": {
+          "connection": {
+            "connection_id": "5b07f38f-d627-4602-b30c-7bdc8e0597c3",
+            "bridge_code": "IT26CJ",
+            "platform": "whatsapp",
+            "group_label": "Hackathon WhatsApp Group",
+            "external_group_id": "whatsapp:8373948",
+            "invite_link": "https://chat.whatsapp.com/example",
+            "via_handle_id": "43b3bfcf-dc4a-438c-b21a-add62f3622e8",
+            "bot_identity": "LoopIn Whatsapp Bridge Bot",
+            "connection_status": "registered-demo-official-api-required",
+            "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+            "created_at": "2026-06-22T08:20:56.456230Z"
+          }
+        }
+      },
+      {
+        "message_id": "687cbb1e-ef62-4887-960f-1eeee083f8ce",
+        "room_code": "IT26CJ",
+        "sender_name": "Teja",
+        "source_platform": "telegram",
+        "content": "hello from telegram",
+        "message_type": "text",
+        "created_at": "2026-06-22T08:20:56.458680Z",
+        "metadata": {
+          "source_group_id": "telegram-group-1",
+          "source_user_handle": "43b3bfcf-dc4a-438c-b21a-add62f3622e8",
+          "loopin_protocol": "v0.1"
+        }
+      }
+    ],
+    "P8QZ40": [
+      {
+        "message_id": "6f1e8712-644e-4272-8105-87a17d37343b",
+        "room_code": "P8QZ40",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "hello",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:18.163270Z",
+        "metadata": {}
+      }
+    ],
+    "TK6RE0": [
+      {
+        "message_id": "8b9509bb-db2e-476c-8152-9d300f75fe47",
+        "room_code": "TK6RE0",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:18.171995Z",
+        "metadata": {}
+      },
+      {
+        "message_id": "700b4d48-0577-422a-93e3-06b5ba7ba097",
+        "room_code": "TK6RE0",
+        "sender_name": "LoopIn AI",
+        "source_platform": "openai",
+        "content": "[Summary via local-mock]\nLocal summary from recent bridge messages:\n- [10:21] web | Tester: We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:18.176485Z",
+        "metadata": {
+          "ai_mode": "summarize",
+          "ai_source": "local-mock",
+          "ok": true,
+          "requested_from": "web"
+        }
+      }
+    ],
+    "YVN4RI": [
+      {
+        "message_id": "40e92130-4922-4550-a256-6269dede10d7",
+        "room_code": "YVN4RI",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Whatsapp group registered as 'Hackathon WhatsApp Group'. Status: registered-demo-official-api-required.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:18.187164Z",
+        "metadata": {
+          "connection": {
+            "connection_id": "a8fc4053-2073-4034-a8d3-9649009650d0",
+            "bridge_code": "YVN4RI",
+            "platform": "whatsapp",
+            "group_label": "Hackathon WhatsApp Group",
+            "external_group_id": "whatsapp:7356261",
+            "invite_link": "https://chat.whatsapp.com/example",
+            "via_handle_id": "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a",
+            "bot_identity": "LoopIn Whatsapp Bridge Bot",
+            "connection_status": "registered-demo-official-api-required",
+            "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+            "created_at": "2026-06-22T10:21:18.186903Z"
+          }
+        }
+      },
+      {
+        "message_id": "88f135e4-e237-428e-a91b-741c93ed0304",
+        "room_code": "YVN4RI",
+        "sender_name": "Teja",
+        "source_platform": "telegram",
+        "content": "hello from telegram",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:18.189029Z",
+        "metadata": {
+          "source_group_id": "telegram-group-1",
+          "source_user_handle": "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a",
+          "loopin_protocol": "v0.1"
+        }
+      }
+    ],
+    "8R4TPF": [
+      {
+        "message_id": "2bf8c416-d972-4a44-8232-937f74930a70",
+        "room_code": "8R4TPF",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "hello",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:54.899405Z",
+        "metadata": {}
+      }
+    ],
+    "D8GEWC": [
+      {
+        "message_id": "ef030f03-7854-4ea9-9b42-621ab79a123c",
+        "room_code": "D8GEWC",
+        "sender_name": "Tester",
+        "source_platform": "web",
+        "content": "We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:54.912278Z",
+        "metadata": {}
+      },
+      {
+        "message_id": "12958dee-c301-4fe3-a7f0-9d59f5be749e",
+        "room_code": "D8GEWC",
+        "sender_name": "LoopIn AI",
+        "source_platform": "openai",
+        "content": "[Summary via local-mock]\nLocal summary from recent bridge messages:\n- [10:21] web | Tester: We need to finish the pitch deck by 5pm.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:54.918256Z",
+        "metadata": {
+          "ai_mode": "summarize",
+          "ai_source": "local-mock",
+          "ok": true,
+          "requested_from": "web"
+        }
+      }
+    ],
+    "1VKDF7": [
+      {
+        "message_id": "cf3ccc0e-93c5-4af3-8384-0d9064d25700",
+        "room_code": "1VKDF7",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Whatsapp group registered as 'Hackathon WhatsApp Group'. Status: registered-demo-official-api-required.",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:54.939431Z",
+        "metadata": {
+          "connection": {
+            "connection_id": "4738ae35-c102-4fa2-8e9d-2d0f54c6b691",
+            "bridge_code": "1VKDF7",
+            "platform": "whatsapp",
+            "group_label": "Hackathon WhatsApp Group",
+            "external_group_id": "whatsapp:6516565",
+            "invite_link": "https://chat.whatsapp.com/example",
+            "via_handle_id": "0057dcc0-89c4-4c70-a48c-bb60480a1a92",
+            "bot_identity": "LoopIn Whatsapp Bridge Bot",
+            "connection_status": "registered-demo-official-api-required",
+            "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+            "created_at": "2026-06-22T10:21:54.938928Z"
+          }
+        }
+      },
+      {
+        "message_id": "0afbe523-6f26-42f8-b3ba-48d2b00efcaf",
+        "room_code": "1VKDF7",
+        "sender_name": "Teja",
+        "source_platform": "telegram",
+        "content": "hello from telegram",
+        "message_type": "text",
+        "created_at": "2026-06-22T10:21:54.942451Z",
+        "metadata": {
+          "source_group_id": "telegram-group-1",
+          "source_user_handle": "0057dcc0-89c4-4c70-a48c-bb60480a1a92",
+          "loopin_protocol": "v0.1"
+        }
+      }
+    ],
+    "AHG35F": [
+      {
+        "message_id": "92417a4f-b44c-497b-92d2-9d83df054391",
+        "room_code": "AHG35F",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Demo bridge is ready. Add your Telegram bot to a Telegram group, then send: /loopin connect AHG35F",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:07:30.032192Z",
+        "metadata": {
+          "demo_setup": true
+        }
+      },
+      {
+        "message_id": "8e2fb090-4243-4edb-a382-14ceee380ce2",
+        "room_code": "AHG35F",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Tejaaswin V joined the LoopIn WhatsApp relay group for Bridge AHG35F.",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:07:56.057499Z",
+        "metadata": {
+          "source_group_label": "LoopIn WhatsApp Relay Group",
+          "twilio_from": "whatsapp:+6589172054"
+        }
+      },
+      {
+        "message_id": "85ae8e05-7b57-46ba-a6af-185abf91062f",
+        "room_code": "AHG35F",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Telegram group 'loopIN' connected to this LoopIn Bridge.",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:08:04.323453Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "source_group_id": "-5433461834"
+        }
+      },
+      {
+        "message_id": "740ffdd6-5222-4a6a-bec2-4a67ef397836",
+        "room_code": "AHG35F",
+        "sender_name": "Tejaaswin",
+        "source_platform": "telegram",
+        "content": "hi\\",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:08:10.414795Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      },
+      {
+        "message_id": "d366973f-6b3e-486a-899a-8d508d27b91a",
+        "room_code": "AHG35F",
+        "sender_name": "Tejaaswin V",
+        "source_platform": "whatsapp",
+        "content": "hi",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:09:14.002614Z",
+        "metadata": {
+          "twilio_from": "whatsapp:+6589172054",
+          "source_group_id": "twilio-whatsapp-relay",
+          "source_group_label": "LoopIn WhatsApp Relay Group"
+        }
+      },
+      {
+        "message_id": "05348ab7-3f74-43f0-acdc-5ed7798bee2f",
+        "room_code": "AHG35F",
+        "sender_name": "Tejaaswin",
+        "source_platform": "telegram",
+        "content": "Hi",
+        "message_type": "text",
+        "created_at": "2026-06-22T14:09:33.964979Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      }
+    ],
+    "RN1R4G": [
+      {
+        "message_id": "78df7a37-5e96-4025-8c7b-bf87aae7f796",
+        "room_code": "RN1R4G",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Demo bridge is ready. Add your Telegram bot to a Telegram group, then send: /loopin connect RN1R4G",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:34:05.543521Z",
+        "metadata": {
+          "demo_setup": true
+        }
+      },
+      {
+        "message_id": "e9df89b2-8dcc-411c-b3fb-0f8aa4c500ea",
+        "room_code": "RN1R4G",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Telegram group 'loopIN' connected to this LoopIn Bridge.",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:37:17.009207Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "source_group_id": "-5433461834"
+        }
+      },
+      {
+        "message_id": "cc0c560d-0e1a-4417-8328-7f7da38f51da",
+        "room_code": "RN1R4G",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Tejaaswin V joined the LoopIn WhatsApp relay group for Bridge RN1R4G.",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:37:33.474217Z",
+        "metadata": {
+          "source_group_label": "LoopIn WhatsApp Relay Group",
+          "twilio_from": "whatsapp:+6589172054"
+        }
+      },
+      {
+        "message_id": "8f13d5e8-dc65-4f6f-a7e6-c55561e030bd",
+        "room_code": "RN1R4G",
+        "sender_name": "Tejaaswin V",
+        "source_platform": "whatsapp",
+        "content": "hi",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:37:44.518810Z",
+        "metadata": {
+          "twilio_from": "whatsapp:+6589172054",
+          "source_group_id": "twilio-whatsapp-relay",
+          "source_group_label": "LoopIn WhatsApp Relay Group"
+        }
+      }
+    ],
+    "XEEBYH": [
+      {
+        "message_id": "61501148-2b4d-4ae1-b456-d3d9042aab37",
+        "room_code": "XEEBYH",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Demo bridge is ready. Add your Telegram bot to a Telegram group, then send: /loopin connect XEEBYH",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:38:36.417272Z",
+        "metadata": {
+          "demo_setup": true
+        }
+      },
+      {
+        "message_id": "b9a48666-a5ff-4fd8-ac88-2775be75e632",
+        "room_code": "XEEBYH",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Telegram group 'loopIN' connected to this LoopIn Bridge.",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:38:51.383851Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "source_group_id": "-5433461834"
+        }
+      },
+      {
+        "message_id": "c7d2b9af-f821-42d7-99ed-7b2019dc2e95",
+        "room_code": "XEEBYH",
+        "sender_name": "LoopIn",
+        "source_platform": "loopin",
+        "content": "Tejaaswin V joined the LoopIn WhatsApp relay group for Bridge XEEBYH.",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:39:02.756356Z",
+        "metadata": {
+          "source_group_label": "LoopIn WhatsApp Relay Group",
+          "twilio_from": "whatsapp:+6589172054"
+        }
+      },
+      {
+        "message_id": "5bc3e905-7dc8-4849-b2a6-45dbbd50a697",
+        "room_code": "XEEBYH",
+        "sender_name": "Tejaaswin V",
+        "source_platform": "whatsapp",
+        "content": "Hello how are you guys doing",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:39:16.217080Z",
+        "metadata": {
+          "twilio_from": "whatsapp:+6589172054",
+          "source_group_id": "twilio-whatsapp-relay",
+          "source_group_label": "LoopIn WhatsApp Relay Group"
+        }
+      },
+      {
+        "message_id": "739ccdac-6e44-4bfc-9112-5c3fb9bba717",
+        "room_code": "XEEBYH",
+        "sender_name": "Tejaaswin",
+        "source_platform": "telegram",
+        "content": "We are doing fine, have a good day",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:39:31.542225Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      },
+      {
+        "message_id": "e41c57eb-1917-4226-9e74-6db65d2459a9",
+        "room_code": "XEEBYH",
+        "sender_name": "Shrinidhi",
+        "source_platform": "telegram",
+        "content": "Doing great",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:39:31.795541Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      },
+      {
+        "message_id": "9811e18a-a202-402d-b0e2-e0cd2e12a1a0",
+        "room_code": "XEEBYH",
+        "sender_name": "Tejaaswin",
+        "source_platform": "telegram",
+        "content": "its working lol",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:39:54.524533Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      },
+      {
+        "message_id": "399011dd-696a-4278-a8e1-723a746eedab",
+        "room_code": "XEEBYH",
+        "sender_name": "Tejaaswin",
+        "source_platform": "telegram",
+        "content": "so im submitting",
+        "message_type": "text",
+        "created_at": "2026-06-24T01:40:00.779462Z",
+        "metadata": {
+          "telegram_chat_id": "-5433461834",
+          "source_group_id": "-5433461834",
+          "source_group_label": "loopIN",
+          "telegram_chat_title": "loopIN"
+        }
+      }
+    ]
+  },
+  "users": {
+    "47c05a46-2159-4850-9cb9-c5baf8ec48e9": {
+      "user_id": "47c05a46-2159-4850-9cb9-c5baf8ec48e9",
+      "display_name": "Teja",
+      "created_at": "2026-06-22T08:20:56.449534Z"
+    },
+    "c242affe-f67a-4ef3-a512-28d993701cc3": {
+      "user_id": "c242affe-f67a-4ef3-a512-28d993701cc3",
+      "display_name": "Teja",
+      "created_at": "2026-06-22T10:21:18.179915Z"
+    },
+    "88776cde-cbf8-4d7a-943c-f60163c4e7da": {
+      "user_id": "88776cde-cbf8-4d7a-943c-f60163c4e7da",
+      "display_name": "Teja",
+      "created_at": "2026-06-22T10:21:54.922519Z"
+    },
+    "954d28d2-ebc2-4c20-8f07-af9fb51ea58a": {
+      "user_id": "954d28d2-ebc2-4c20-8f07-af9fb51ea58a",
+      "display_name": "Teja",
+      "created_at": "2026-06-22T14:07:30.022918Z"
+    },
+    "399d819a-d256-4120-aaf9-77b47d603514": {
+      "user_id": "399d819a-d256-4120-aaf9-77b47d603514",
+      "display_name": "Teja",
+      "created_at": "2026-06-24T01:34:05.535851Z"
+    },
+    "4289f36c-6b04-49f4-b578-2c294c9e8a6d": {
+      "user_id": "4289f36c-6b04-49f4-b578-2c294c9e8a6d",
+      "display_name": "Teja",
+      "created_at": "2026-06-24T01:38:36.405351Z"
+    }
+  },
+  "handles": {
+    "43b3bfcf-dc4a-438c-b21a-add62f3622e8": {
+      "handle_id": "43b3bfcf-dc4a-438c-b21a-add62f3622e8",
+      "user_id": "47c05a46-2159-4850-9cb9-c5baf8ec48e9",
+      "platform": "telegram",
+      "handle_label": "@teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-22T08:20:56.454000Z"
+    },
+    "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a": {
+      "handle_id": "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a",
+      "user_id": "c242affe-f67a-4ef3-a512-28d993701cc3",
+      "platform": "telegram",
+      "handle_label": "@teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-22T10:21:18.184590Z"
+    },
+    "0057dcc0-89c4-4c70-a48c-bb60480a1a92": {
+      "handle_id": "0057dcc0-89c4-4c70-a48c-bb60480a1a92",
+      "user_id": "88776cde-cbf8-4d7a-943c-f60163c4e7da",
+      "platform": "telegram",
+      "handle_label": "@teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-22T10:21:54.928537Z"
+    },
+    "7e031363-9b8a-430e-bc14-9733f089bda0": {
+      "handle_id": "7e031363-9b8a-430e-bc14-9733f089bda0",
+      "user_id": "954d28d2-ebc2-4c20-8f07-af9fb51ea58a",
+      "platform": "telegram",
+      "handle_label": "Telegram handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-22T14:07:30.024923Z"
+    },
+    "5ba93288-1ab1-4819-abec-0691abd9c27c": {
+      "handle_id": "5ba93288-1ab1-4819-abec-0691abd9c27c",
+      "user_id": "954d28d2-ebc2-4c20-8f07-af9fb51ea58a",
+      "platform": "whatsapp",
+      "handle_label": "WhatsApp handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-22T14:07:30.026359Z"
+    },
+    "6fb5ed3f-8604-45bb-99e5-56e868d5978a": {
+      "handle_id": "6fb5ed3f-8604-45bb-99e5-56e868d5978a",
+      "user_id": "399d819a-d256-4120-aaf9-77b47d603514",
+      "platform": "telegram",
+      "handle_label": "Telegram handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-24T01:34:05.537402Z"
+    },
+    "b727b679-ab3e-4a16-b551-bbe97caeba89": {
+      "handle_id": "b727b679-ab3e-4a16-b551-bbe97caeba89",
+      "user_id": "399d819a-d256-4120-aaf9-77b47d603514",
+      "platform": "whatsapp",
+      "handle_label": "WhatsApp handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-24T01:34:05.538212Z"
+    },
+    "2847089b-0c27-4ea6-a562-c97666b9b56e": {
+      "handle_id": "2847089b-0c27-4ea6-a562-c97666b9b56e",
+      "user_id": "4289f36c-6b04-49f4-b578-2c294c9e8a6d",
+      "platform": "telegram",
+      "handle_label": "Telegram handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-24T01:38:36.408649Z"
+    },
+    "26cc6701-611a-4339-8f88-c7a70eaaba49": {
+      "handle_id": "26cc6701-611a-4339-8f88-c7a70eaaba49",
+      "user_id": "4289f36c-6b04-49f4-b578-2c294c9e8a6d",
+      "platform": "whatsapp",
+      "handle_label": "WhatsApp handle for Teja",
+      "external_user_id": null,
+      "auth_status": "authorized-demo",
+      "created_at": "2026-06-24T01:38:36.410785Z"
+    }
+  },
+  "handles_by_user": {
+    "47c05a46-2159-4850-9cb9-c5baf8ec48e9": [
+      "43b3bfcf-dc4a-438c-b21a-add62f3622e8"
+    ],
+    "c242affe-f67a-4ef3-a512-28d993701cc3": [
+      "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a"
+    ],
+    "88776cde-cbf8-4d7a-943c-f60163c4e7da": [
+      "0057dcc0-89c4-4c70-a48c-bb60480a1a92"
+    ],
+    "954d28d2-ebc2-4c20-8f07-af9fb51ea58a": [
+      "5ba93288-1ab1-4819-abec-0691abd9c27c",
+      "7e031363-9b8a-430e-bc14-9733f089bda0"
+    ],
+    "399d819a-d256-4120-aaf9-77b47d603514": [
+      "6fb5ed3f-8604-45bb-99e5-56e868d5978a",
+      "b727b679-ab3e-4a16-b551-bbe97caeba89"
+    ],
+    "4289f36c-6b04-49f4-b578-2c294c9e8a6d": [
+      "26cc6701-611a-4339-8f88-c7a70eaaba49",
+      "2847089b-0c27-4ea6-a562-c97666b9b56e"
+    ]
+  },
+  "connections": {
+    "5b07f38f-d627-4602-b30c-7bdc8e0597c3": {
+      "connection_id": "5b07f38f-d627-4602-b30c-7bdc8e0597c3",
+      "bridge_code": "IT26CJ",
+      "platform": "whatsapp",
+      "group_label": "Hackathon WhatsApp Group",
+      "external_group_id": "whatsapp:8373948",
+      "invite_link": "https://chat.whatsapp.com/example",
+      "via_handle_id": "43b3bfcf-dc4a-438c-b21a-add62f3622e8",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-22T08:20:56.456230Z"
+    },
+    "a8fc4053-2073-4034-a8d3-9649009650d0": {
+      "connection_id": "a8fc4053-2073-4034-a8d3-9649009650d0",
+      "bridge_code": "YVN4RI",
+      "platform": "whatsapp",
+      "group_label": "Hackathon WhatsApp Group",
+      "external_group_id": "whatsapp:7356261",
+      "invite_link": "https://chat.whatsapp.com/example",
+      "via_handle_id": "5e1ac7ba-fc62-4f5a-898f-15cc8644ee8a",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-22T10:21:18.186903Z"
+    },
+    "4738ae35-c102-4fa2-8e9d-2d0f54c6b691": {
+      "connection_id": "4738ae35-c102-4fa2-8e9d-2d0f54c6b691",
+      "bridge_code": "1VKDF7",
+      "platform": "whatsapp",
+      "group_label": "Hackathon WhatsApp Group",
+      "external_group_id": "whatsapp:6516565",
+      "invite_link": "https://chat.whatsapp.com/example",
+      "via_handle_id": "0057dcc0-89c4-4c70-a48c-bb60480a1a92",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-22T10:21:54.938928Z"
+    },
+    "47d3091f-9d96-4fce-a81c-81705922db09": {
+      "connection_id": "47d3091f-9d96-4fce-a81c-81705922db09",
+      "bridge_code": "AHG35F",
+      "platform": "whatsapp",
+      "group_label": "LoopIn WhatsApp Relay Group",
+      "external_group_id": "twilio-whatsapp-relay",
+      "invite_link": "https://chat.whatsapp.com/demo-invite-link",
+      "via_handle_id": "5ba93288-1ab1-4819-abec-0691abd9c27c",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-22T14:07:30.029124Z"
+    },
+    "611efdb6-ec0f-4a18-a468-c111c481517c": {
+      "connection_id": "611efdb6-ec0f-4a18-a468-c111c481517c",
+      "bridge_code": "AHG35F",
+      "platform": "telegram",
+      "group_label": "loopIN",
+      "external_group_id": "-5433461834",
+      "invite_link": null,
+      "via_handle_id": null,
+      "bot_identity": "LoopIn Telegram Bridge Bot",
+      "connection_status": "active-demo",
+      "compliance_note": null,
+      "created_at": "2026-06-22T14:08:03.595290Z"
+    },
+    "a499121e-80c5-4323-a4cf-44f81dada9aa": {
+      "connection_id": "a499121e-80c5-4323-a4cf-44f81dada9aa",
+      "bridge_code": "RN1R4G",
+      "platform": "whatsapp",
+      "group_label": "LoopIn WhatsApp Relay Group",
+      "external_group_id": "twilio-whatsapp-relay",
+      "invite_link": "https://chat.whatsapp.com/demo-invite-link",
+      "via_handle_id": "b727b679-ab3e-4a16-b551-bbe97caeba89",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-24T01:34:05.540849Z"
+    },
+    "445a8302-8080-4019-b381-956bacccf3a4": {
+      "connection_id": "445a8302-8080-4019-b381-956bacccf3a4",
+      "bridge_code": "RN1R4G",
+      "platform": "telegram",
+      "group_label": "loopIN",
+      "external_group_id": "-5433461834",
+      "invite_link": null,
+      "via_handle_id": null,
+      "bot_identity": "LoopIn Telegram Bridge Bot",
+      "connection_status": "active-demo",
+      "compliance_note": null,
+      "created_at": "2026-06-24T01:37:16.219325Z"
+    },
+    "ead8aa13-30d9-4090-8c3a-526fd0810cad": {
+      "connection_id": "ead8aa13-30d9-4090-8c3a-526fd0810cad",
+      "bridge_code": "XEEBYH",
+      "platform": "whatsapp",
+      "group_label": "LoopIn WhatsApp Relay Group",
+      "external_group_id": "twilio-whatsapp-relay",
+      "invite_link": "https://chat.whatsapp.com/demo-invite-link",
+      "via_handle_id": "26cc6701-611a-4339-8f88-c7a70eaaba49",
+      "bot_identity": "LoopIn Whatsapp Bridge Bot",
+      "connection_status": "registered-demo-official-api-required",
+      "compliance_note": "Demo registration only. A production WhatsApp group bridge must use Meta-approved WhatsApp Business/Groups APIs or another compliant official route; unofficial WhatsApp Web automation is intentionally not implemented.",
+      "created_at": "2026-06-24T01:38:36.413496Z"
+    },
+    "a823a363-0217-4d9a-85ac-41c3133fe185": {
+      "connection_id": "a823a363-0217-4d9a-85ac-41c3133fe185",
+      "bridge_code": "XEEBYH",
+      "platform": "telegram",
+      "group_label": "loopIN",
+      "external_group_id": "-5433461834",
+      "invite_link": null,
+      "via_handle_id": null,
+      "bot_identity": "LoopIn Telegram Bridge Bot",
+      "connection_status": "active-demo",
+      "compliance_note": null,
+      "created_at": "2026-06-24T01:38:50.652920Z"
+    }
+  },
+  "bridge_to_connections": {
+    "OAWHJ0": [],
+    "3GP1LZ": [],
+    "IT26CJ": [
+      "5b07f38f-d627-4602-b30c-7bdc8e0597c3"
+    ],
+    "P8QZ40": [],
+    "TK6RE0": [],
+    "YVN4RI": [
+      "a8fc4053-2073-4034-a8d3-9649009650d0"
+    ],
+    "8R4TPF": [],
+    "D8GEWC": [],
+    "1VKDF7": [
+      "4738ae35-c102-4fa2-8e9d-2d0f54c6b691"
+    ],
+    "AHG35F": [
+      "47d3091f-9d96-4fce-a81c-81705922db09",
+      "611efdb6-ec0f-4a18-a468-c111c481517c"
+    ],
+    "RN1R4G": [
+      "445a8302-8080-4019-b381-956bacccf3a4",
+      "a499121e-80c5-4323-a4cf-44f81dada9aa"
+    ],
+    "XEEBYH": [
+      "a823a363-0217-4d9a-85ac-41c3133fe185",
+      "ead8aa13-30d9-4090-8c3a-526fd0810cad"
+    ]
+  },
+  "platform_group_to_bridge": [
+    {
+      "platform": "whatsapp",
+      "group_id": "whatsapp:8373948",
+      "bridge_code": "IT26CJ"
+    },
+    {
+      "platform": "whatsapp",
+      "group_id": "whatsapp:7356261",
+      "bridge_code": "YVN4RI"
+    },
+    {
+      "platform": "whatsapp",
+      "group_id": "whatsapp:6516565",
+      "bridge_code": "1VKDF7"
+    },
+    {
+      "platform": "whatsapp",
+      "group_id": "twilio-whatsapp-relay",
+      "bridge_code": "XEEBYH"
+    },
+    {
+      "platform": "telegram",
+      "group_id": "-5433461834",
+      "bridge_code": "XEEBYH"
+    }
+  ],
+  "telegram_chat_to_room": {
+    "-5433461834": "XEEBYH"
+  },
+  "room_to_telegram_chats": {
+    "OAWHJ0": [],
+    "3GP1LZ": [],
+    "IT26CJ": [],
+    "P8QZ40": [],
+    "TK6RE0": [],
+    "YVN4RI": [],
+    "8R4TPF": [],
+    "D8GEWC": [],
+    "1VKDF7": [],
+    "AHG35F": [
+      "-5433461834"
+    ],
+    "RN1R4G": [
+      "-5433461834"
+    ],
+    "XEEBYH": [
+      "-5433461834"
+    ]
+  },
+  "watches": {},
+  "default_whatsapp_bridge_code": "XEEBYH",
+  "whatsapp_sender_to_room": {
+    "whatsapp:+6589172054": "XEEBYH"
+  },
+  "whatsapp_participants": {
+    "OAWHJ0": {},
+    "3GP1LZ": {},
+    "IT26CJ": {},
+    "P8QZ40": {},
+    "TK6RE0": {},
+    "YVN4RI": {},
+    "8R4TPF": {},
+    "D8GEWC": {},
+    "1VKDF7": {},
+    "AHG35F": {
+      "whatsapp:+6589172054": "Tejaaswin V"
+    },
+    "RN1R4G": {
+      "whatsapp:+6589172054": "Tejaaswin V"
+    },
+    "XEEBYH": {
+      "whatsapp:+6589172054": "Tejaaswin V"
+    }
+  }
+}

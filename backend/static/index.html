@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoopIn Protocol Console</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">PyCon Hackathon MVP</p>
+        <h1>LoopIn</h1>
+        <p class="tagline">Telegram ↔ WhatsApp bridge protocol with OpenAI-powered catch-up, summaries, translations, and action items.</p>
+      </div>
+      <div id="status" class="status">Checking backend...</div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Demo status</h2>
+        <p id="backendStatus">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>What this demo proves</h2>
+        <p class="muted">LoopIn is not a replacement chat app. This console only monitors the protocol relay between native platforms.</p>
+      </div>
+    </section>
+
+    <section class="card big-step">
+      <div>
+        <h2>Start simple</h2>
+        <p class="muted">Creates a bridge and demo handles. Then connect Telegram and WhatsApp transports.</p>
+      </div>
+      <button id="startDemo" class="primary">Start clean demo</button>
+    </section>
+
+    <section class="grid three">
+      <div class="card step-card">
+        <span class="num">1</span>
+        <h3>Set Telegram webhook</h3>
+        <p class="muted">Do this after your tunnel URL is inside <code>.env</code> and FastAPI is restarted.</p>
+        <button id="setWebhook">Set Telegram webhook</button>
+        <pre id="webhookResult"></pre>
+      </div>
+      <div class="card step-card">
+        <span class="num">2</span>
+        <h3>Connect Telegram group</h3>
+        <p class="muted">Add the bot to your Telegram group, then send this command inside that group.</p>
+        <div class="command" id="telegramCommand">Start demo first</div>
+        <button id="copyCommand" class="secondary">Copy command</button>
+      </div>
+      <div class="card step-card">
+        <span class="num">3</span>
+        <h3>Connect WhatsApp</h3>
+        <p class="muted">Set Twilio once to this stable incoming URL. Then WhatsApp users join by sending the join command to the sandbox.</p>
+        <div class="label-mini">WhatsApp join command</div>
+        <div class="command" id="whatsappJoinCommand">Start demo first</div>
+        <button id="copyWhatsAppJoin" class="secondary">Copy join command</button>
+        <div class="label-mini top-gap">When a message comes in</div>
+        <div class="command" id="whatsappWebhook">Start demo first</div>
+        <button id="copyWhatsAppWebhook" class="secondary">Copy incoming URL</button>
+        <div class="label-mini top-gap">Status callback URL</div>
+        <div class="command" id="whatsappStatusCallback">Start demo first</div>
+        <button id="copyWhatsAppStatusCallback" class="secondary">Copy status URL</button>
+      </div>
+    </section>
+
+    <section class="card bridge-card">
+      <div>
+        <h2>Current bridge</h2>
+        <p id="bridgeInfo" class="muted">No bridge selected yet.</p>
+      </div>
+      <div class="actions">
+        <button id="simulateWhatsApp" class="secondary">Simulate WhatsApp message</button>
+        <button id="refreshStatus" class="secondary">Refresh status</button>
+        <button id="testWhatsApp" class="secondary">Test WhatsApp outbound</button>
+      </div>
+      <div class="relay-health">
+        <h3>Relay smoothness</h3>
+        <p class="muted small">Outbound delivery now runs in the background so Telegram/Twilio webhooks return faster.</p>
+        <pre id="relayHealth">No relay events yet.</pre>
+      </div>
+    </section>
+
+    <section class="card ai-card">
+      <div>
+        <h2>OpenAI bridge assistant</h2>
+        <p class="muted">These commands read recent bridge messages and relay the AI result back to Telegram, WhatsApp, and this monitor.</p>
+      </div>
+      <div class="actions">
+        <button id="aiSummary">AI summary</button>
+        <button id="aiActions" class="secondary">Action items</button>
+        <button id="aiCatchup" class="secondary">Catch-up</button>
+      </div>
+      <div class="translate-row">
+        <input id="translateLanguage" placeholder="Translate to language, e.g. Tamil" />
+        <button id="aiTranslate" class="secondary">Translate</button>
+      </div>
+      <p class="muted small">Same commands work inside Telegram/WhatsApp: <code>/loopin summarize</code>, <code>/loopin actionitems</code>, <code>/loopin catchup</code>, <code>/loopin translate Tamil</code>.</p>
+    </section>
+
+    <section class="chat card">
+      <div class="chat-header">
+        <div>
+          <h2>Protocol relay monitor</h2>
+          <p class="muted no-margin">Shows Telegram, WhatsApp, web test, and OpenAI messages passing through LoopIn Protocol.</p>
+        </div>
+        <span id="activeRoom">No bridge</span>
+      </div>
+      <div id="messages" class="messages"></div>
+      <form id="sendForm" class="composer">
+        <input id="messageInput" placeholder="Test relay from console..." autocomplete="off" />
+        <button type="submit">Relay test</button>
+      </form>
+    </section>
+
+    <details class="card advanced">
+      <summary>Advanced: open existing bridge</summary>
+      <div class="advanced-grid">
+        <div>
+          <h3>Open existing bridge</h3>
+          <label>Bridge code</label>
+          <input id="roomCode" placeholder="ABC123" />
+          <button id="joinRoom">Open bridge monitor</button>
+        </div>
+        <div>
+          <h3>Debug endpoints</h3>
+          <p class="muted"><code>/telegram/debug</code>, <code>/whatsapp/status</code>, <code>/api/demo/relay-events</code>, <code>/whatsapp/test-send/BRIDGECODE</code>, and <code>/openai/status</code> help you check which adapter is configured. WhatsApp supports <code>/loopin join BRIDGECODE</code> and <code>/loopin participants</code> directly from the sandbox chat.</p>
+        </div>
+      </div>
+    </details>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
