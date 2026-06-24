@@ -29,6 +29,7 @@ This project used ChatGPT as a technical and product development assistant throu
 
 ### Contributors and roles
 - Tejaaswin V: project ideation, product direction, Telegram bot setup, Twilio Sandbox setup, testing, deployment, and pitch preparation.
+- Madichetti Akshara: team member involved in product testing, WhatsApp relay validation, user-flow feedback, presentation refinement, and overall hackathon collaboration.
 - WhatsApp sandbox participants: helped test WhatsApp join flow, message relay, and group relay behavior.
 - Telegram test group participants: helped test Telegram-to-WhatsApp relay and bot command behavior.
 
